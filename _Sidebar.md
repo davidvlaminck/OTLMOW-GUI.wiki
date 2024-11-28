@@ -3,7 +3,7 @@
 
 ***
 
-## 👨‍🏫 Inhoud
+## Inhoud
 
 * **[🏡 Home](https://github.com/davidvlaminck/otlmow-gui/wiki/Home)**
 
