@@ -1,16 +1,13 @@
-Welcome to the OTLMOW-GUI wiki!
+Welkom bij de OTLMOW-GUI wiki!
 
-This will be the documentation for the OTL Wizard.
+Dit zal de documentatie zijn voor de OTL Wizard 2.
 
-Functionality that is currently available in the application:
-* Creating a project with a subset
-* Ability to share a project with a coworker
-* Ability to import a project shared by someone else
-* Generating a template based on a subset with user specific options
-* Loading in a template with data to check if it is OTL conform
--> File extensions supported are Excel and CSV
-* Showing the data visually where users can see relations and objects
-* Generating the difference between DAVIE data and already loaded in data
-* Export data as a CSV, JSON or XLSX document
-
-
+Functionaliteit die momenteel beschikbaar is in de applicatie:
+* Het maken van een project met een subset
+* Mogelijkheid om een project te delen met een collega
+* Mogelijkheid om een project geïmporteerd door iemand anders te importeren
+* Het genereren van een sjabloon op basis van een subset met gebruikersspecifieke opties
+* Het laden van een sjabloon met gegevens om te controleren of het OTL-conform is (ondersteunde bestandsformaten zijn Excel, CSV, JSON en GeoJSON)
+* Het visueel weergeven van de gegevens waar gebruikers relaties en objecten kunnen zien
+* Het genereren van het verschil tussen DAVIE-gegevens en al geladen gegevens
+* Gegevens exporteren als een Excel, CSV, JSON of GeoJSON bestand
