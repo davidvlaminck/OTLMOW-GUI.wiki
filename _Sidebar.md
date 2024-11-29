@@ -6,5 +6,6 @@
 ## Inhoud
 
 * **[🏡 Home](https://github.com/davidvlaminck/otlmow-gui/wiki/Home)**
+* **[Installatie](https://github.com/davidvlaminck/otlmow-gui/wiki/Installation)**
 
 
