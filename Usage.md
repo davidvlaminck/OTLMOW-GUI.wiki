@@ -50,12 +50,36 @@ Deze moet je eerst oplossen voordat je verder kan gaan. In de rechterkant van he
 de fouten. 
 
 ## Asset data bewerken
-In deze stap kan je een aantal verschillende schermen gebruiken om data te visualiseren en te bewerken.
+In deze stap kan je een aantal verschillende schermen gebruiken om data te visualiseren en te bewerken. Wijzigingen 
+die je in deze stap aanbrengt, worden automatisch opgeslagen.
+Er zijn verschillende schermen die je kan gebruiken:
+1. [Relaties veranderen](#relaties-veranderen)
+2. [Data visualisatie](#data-visualisatie)
+3. [Data veranderen](#data-veranderen)
 
-#TODO
-### Relaties
-#TODO
-### Visualisatie
+### Relaties veranderen
+In dit scherm kan je objecten en relaties bekijken en relaties toevoegen of verwijderen. Je kan objecten filteren op 
+hun naam, identificator of klassennaam. In het linkse deel van het scherm kan je objecten selecteren en de 
+attributen zien. Standaard staan de objecten ingeklapt per type. Je kan de objecten uitklappen door op de pijl te 
+klikken. Na het selecteren van één of meerdere objecten in het linkse deel, kan je de bestaande relaties bekijken in 
+het rechtste deel en eventueel verwijderen. Daarnaast kan je ook nieuwe relaties toevoegen in het middelste deel. Je 
+kan een relatie toevoegen door op de knop 'Voeg relaties toe' te klikken. Je kan een relatie verwijderen door op de 
+knop 'Verwijder relaties' te klikken. Na het toevoegen of verwijderen van een relatie verschijnt deze 
+respectievelijk in het rechtse of middelste deel van het scherm, gemarkeerd met een groene achtergrond. Dit duidt 
+steeds de laatste wijzigingen aan, zodat je deze indien nodig ook kan terugdraaien.
+Er is ook de mogelijkheid om een Externe asset toe te voegen. Dit is een object dat niet in de huidige dataset zit, 
+maar waarnaar je toch een relatie wilt leggen, zoals bv. een Agent. Je kan een Externe asset toevoegen door op de 
+knop 'Voeg extern OTL-asset toe' te klikken. Externe assets waar je geen relatie mee hebt, worden automatisch 
+verwijderd bij het exporteren van de data.
+
+### Data visualisatie
+In dit scherm kan je de objecten en hun relaties visualiseren. De objecten worden weergegeven als vierkanten en de 
+relaties als pijlen. Je kan inzoomen en uitzoomen op de visualisatie. Door met de muis over een object te gaan, zie 
+je ook de attributen van dat object. Je kan de objecten ook verslepen om de visualisatie te veranderen, maar er is 
+een zwaartekracht die de objecten terug naar hun oorspronkelijke positie trekt. Onderaan staat een legende die de 
+kleuren van de relaties toont.
+
+### Data veranderen
 #TODO
 
 ## Asset data exporteren
