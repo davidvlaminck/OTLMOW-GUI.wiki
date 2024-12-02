@@ -51,6 +51,11 @@ de fouten.
 
 ## Asset data bewerken
 In deze stap kan je een aantal verschillende schermen gebruiken om data te visualiseren en te bewerken.
+
+#TODO
+### Relaties
+#TODO
+### Visualisatie
 #TODO
 
 ## Asset data exporteren
