@@ -7,5 +7,5 @@
 
 * **[🏡 Home](https://github.com/davidvlaminck/otlmow-gui/wiki/Home)**
 * **[Installation](https://github.com/davidvlaminck/otlmow-gui/wiki/Installation)**
-
+* **[Usage](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage)**
 
