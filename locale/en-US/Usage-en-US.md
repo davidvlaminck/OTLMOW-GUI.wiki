@@ -15,9 +15,9 @@ Changes you make within the project, such as importing or modifying data are aut
 ## Process of a project
 A project goes through different steps. Below are the steps described that a project goes through.
 1. [Creating a template](#creating-a-template)
-2. [Entering asset data](#entering-asset-data)
-3. [Editing asset data](#editing-asset-data) (only if there are no errors in step 2)
-4. [Exporting asset data](#exporting-asset-data) (only if there are no errors in step 2)
+2. [Insert asset data](#insert-asset-data)
+3. [Change asset data](#change-asset-data) (only if there are no errors in step 2)
+4. [Export asset data](#export-asset-data) (only if there are no errors in step 2)
 
 ## Creating a template
 In this step you can optionally create a template. This is a fill-in template, based on the specified subset. The
