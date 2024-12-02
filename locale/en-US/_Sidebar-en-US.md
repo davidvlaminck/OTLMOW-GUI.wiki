@@ -11,8 +11,7 @@
   * **[Projects](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage-en-US#projects)**
   * **[Process of a project](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage-en-US#process-of-a-project)**
   * **[Creating a template](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage-en-US#creating-a-template)**
-    * **[Additional settings of a template](https://github.
-      com/davidvlaminck/otlmow-gui/wiki/Usage-en-US#additional-settings-of-a-template)**
+    * **[Additional settings of a template](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage-en-US#additional-settings-of-a-template)**
   * **[Insert asset data](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage-en-US#insert-asset-data)**
   * **[Change asset data](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage-en-US#change-asset-data)**
     * **[Relation changes](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage-en-US#relation-changes)**
