@@ -1,5 +1,5 @@
-| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/davidvlaminck/otlmow-gui/wiki/Home-en-US) | [![nl-BE](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/nl.png)](https://github.com/davidvlaminck/otlmow-gui/wiki/Home) |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------| 
+| [![en-US](https://raw.githubusercontent.com/davidvlaminck/otlmow-gui/wiki/us.svg)](https://github.com/davidvlaminck/otlmow-gui/wiki/Home-en-US) | [![nl-BE](https://raw.githubusercontent.com/davidvlaminck/otlmow-gui/wiki/nl.svg)](https://github.com/davidvlaminck/otlmow-gui/wiki/Home) |
+|-------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------| 
 
 ***
 
@@ -18,3 +18,4 @@
     * **[Data visualisatie](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage#data-visualisatie)**
     * **[Data veranderen](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage#data-veranderen)**
   * **[Asset data exporteren](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage#asset-data-exporteren)**
+  * **[Ontwikkeling](https://github.com/davidvlaminck/otlmow-gui/wiki/Development)**
