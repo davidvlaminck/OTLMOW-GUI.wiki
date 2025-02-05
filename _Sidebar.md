@@ -1,5 +1,5 @@
-| [![en-US](https://raw.githubusercontent.com/wiki/davidvlaminck/otlmow-gui/images/us.svg)](https://github.com/davidvlaminck/otlmow-gui/wiki/Home-en-US) | [![nl-BE](https://raw.githubusercontent.com/wiki/davidvlaminck/otlmow-gui/images/nl.svg)](https://github.com/davidvlaminck/otlmow-gui/wiki/Home) |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------| 
+| [![en-US](https://raw.githubusercontent.com/wiki/davidvlaminck/otlmow-gui/images/us.png)](https://github.com/davidvlaminck/otlmow-gui/wiki/Home-en-US) | [![nl-BE](https://raw.githubusercontent.com/wiki/davidvlaminck/otlmow-gui/images/nl.png)](https://github.com/davidvlaminck/otlmow-gui/wiki/Home) |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------| 
 
 ***
 
