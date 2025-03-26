@@ -16,6 +16,5 @@
   * **[Asset data bewerken](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage#asset-data-bewerken)**
     * **[Relaties veranderen](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage#relaties-veranderen)**
     * **[Data visualisatie](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage#data-visualisatie)**
-    * **[Data veranderen](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage#data-veranderen)**
   * **[Asset data exporteren](https://github.com/davidvlaminck/otlmow-gui/wiki/Usage#asset-data-exporteren)**
   * **[Ontwikkeling](https://github.com/davidvlaminck/otlmow-gui/wiki/Development)**

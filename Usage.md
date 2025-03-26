@@ -55,7 +55,6 @@ die je in deze stap aanbrengt, worden automatisch opgeslagen.
 Er zijn verschillende schermen die je kan gebruiken:
 1. [Relaties veranderen](#relaties-veranderen)
 2. [Data visualisatie](#data-visualisatie)
-3. [Data veranderen](#data-veranderen)
 
 ### Relaties veranderen
 In dit scherm kan je objecten en relaties bekijken en relaties toevoegen of verwijderen. Je kan objecten filteren op 
@@ -78,9 +77,6 @@ relaties als pijlen. Je kan inzoomen en uitzoomen op de visualisatie. Door met d
 je ook de attributen van dat object. Je kan de objecten ook verslepen om de visualisatie te veranderen, maar er is 
 een zwaartekracht die de objecten terug naar hun oorspronkelijke positie trekt. Onderaan staat een legende die de 
 kleuren van de relaties toont.
-
-### Data veranderen
-#TODO
 
 ## Asset data exporteren
 In deze stap kan je de data exporteren naar Excel, CSV, JSON en GeoJSON formaat. Alle objecten die zijn ingeladen en 

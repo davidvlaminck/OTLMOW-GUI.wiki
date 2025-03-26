@@ -52,7 +52,6 @@ you make in this step are automatically saved.
 There are different screens you can use:
 1. [Relation changes](#relation-changes)
 2. [Data visualization](#data-visualization)
-3. [Data changes](#data-changes)
 
 ### Relation changes
 In this screen you can view objects and relationships and add or remove relationships. You can filter objects on
@@ -74,9 +73,6 @@ relationships as arrows. You can zoom in and out on the visualization. By hoveri
 the attributes of that object. You can also drag the objects to change the visualization, but there is
 a gravity that pulls the objects back to their original position. At the bottom is a legend that shows the
 colors of the relationships.
-
-### Data changes
-#TODO
 
 ## Export asset data
 In this step you can export the data to Excel, CSV, JSON and GeoJSON format. All objects that are loaded in and
