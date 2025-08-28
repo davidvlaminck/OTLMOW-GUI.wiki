@@ -18,3 +18,7 @@ Functionaliteit die momenteel beschikbaar is in de applicatie:
 * Gegevens exporteren als een Excel, CSV, JSON of GeoJSON bestand
 
 Aan de zijkant kunt u klikken en door de verschillende pagina's van de handleiding bladeren.
+
+Er is ook een opname beschikbaar van een webinar op 15 mei 2025:
+https://www.youtube.com/watch?v=ou70CyruSKA
+De presentatie van toen is ook beschikbaar [hier](https://wegenenverkeer.be/sites/default/files/uploads/documenten/20250515%20Infosessie_Live_demo-OTL_Wizard_2_Tool.pdf).
